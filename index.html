@@ -1,43 +1,119 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>dq的第一个电子名片</title>
-    <style>  
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>党旗 · 个人名片</title>
+    <style>
+      :root {
+        --bg: #f4f7fb;
+        --card: #ffffff;
+        --text: #1f2937;
+        --sub: #4b5563;
+        --accent: #2563eb;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
       body {
         margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        background: linear-gradient(135deg, #e8eefc, var(--bg));
+        font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+        color: var(--text);
+      }
+
+      .card {
+        width: min(760px, 100%);
+        background: var(--card);
+        border-radius: 18px;
+        box-shadow: 0 14px 40px rgba(37, 99, 235, 0.14);
+        overflow: hidden;
+      }
+
+      .header {
+        background: linear-gradient(135deg, #2563eb, #1d4ed8);
+        color: #fff;
+        padding: 34px 30px;
+      }
+
+      .name {
+        margin: 0;
+        font-size: 34px;
+        letter-spacing: 1px;
+      }
+
+      .tag {
+        margin-top: 8px;
+        font-size: 16px;
+        opacity: 0.95;
+      }
+
+      .content {
+        padding: 28px 30px 30px;
+      }
+
+      .item {
+        margin: 0 0 14px;
+        line-height: 1.8;
+        color: var(--sub);
+      }
+
+      .label {
+        display: inline-block;
+        min-width: 92px;
+        font-weight: 700;
+        color: var(--text);
+      }
+
+      .goal {
+        margin-top: 18px;
+        padding: 16px;
+        border-radius: 12px;
+        background: #eef4ff;
+        border-left: 4px solid var(--accent);
+        color: #1e3a8a;
+      }
+
+      @media (max-width: 560px) {
+        .header,
+        .content {
+          padding: 24px 20px;
+        }
+
+        .name {
+          font-size: 28px;
+        }
+
+        .label {
+          min-width: 78px;
+        }
       }
     </style>
   </head>
   <body>
-    <div style="
-      background-color:#f1f1f1;
-      text-align:center;
-      padding:40px;
-    ">
-      <img src="https://i.imgs.ovh/2026/04/12/ZdwmJx.jpeg" alt="党旗" style="border-radius:50%;width=" 80px"="" height="80px;object-fit:cover;">
-    </div>
-    <div style="
-      max-width:700px;
-      margin:30px auto;
-      padding:15px;
-      line-height:1.7;
-    ">
-      <p>大家好，我叫党旗，来自北京朝阳，现在是中国地质大学的一名本科生。</p>
-      <p>平时我的生活可以简单概括为“动静结合”——“动”是喜欢泡在球场打球，从篮球到羽毛球都很愿意参与，喜欢那种在球场上奔跑、和队友一起配合的感觉，运动对我来说是释放压力、保持状态最好的方式；“静”是喜欢玩音乐，无论是弹弹吉他、自己琢磨写点旋律，还是听各种风格的歌，音乐总能带给我放松和灵感的瞬间。这两个爱好一收一放，让我在学业之外的生活充实也开心。</p>
-      <p>而在学习上，我目前正努力入门电脑编程。说实话，从打球玩乐器到面对代码，这个过程挺有挑战的，但我一直觉得，不会的就去学，慢一点也没关系。可能正是这种“从零开始”的状态让我更愿意踏实啃基础，希望自己可以一步步从“编程小白”成长为能写出实用代码的人。</p>
-      <p>很珍惜能在这里与大家相遇，如果大家有编程学习的心得，或是也喜欢运动、音乐，欢迎随时和我交流～期待与你们一起进步，多多指教！</p>
-      <p>加油dq，持续向上</p>
-    </div>
-    <div style="
-      background-color:#f1f1f1;
-      text-align:center;
-      padding:40px;
-      font-size:12px;
-    ">
-      <p>我的网站</p><p>
-      <a href="https://app.4399.cn/">友情链接</a>
-    </p></div>
+    <main class="card">
+      <header class="header">
+        <h1 class="name">党旗</h1>
+        <p class="tag">中国地质大学大一学生 · 数据计算及应用专业</p>
+      </header>
+
+      <section class="content">
+        <p class="item"><span class="label">学校：</span>中国地质大学</p>
+        <p class="item"><span class="label">年级：</span>大一</p>
+        <p class="item"><span class="label">专业：</span>数据计算及应用</p>
+        <p class="item"><span class="label">方向：</span>金融分析</p>
+
+        <p class="goal">
+          我希望在大学阶段打好数学、编程和数据分析基础，未来进入金融分析领域，做出有价值的数据洞察。
+        </p>
+      </section>
+    </main>
   </body>
 </html>
